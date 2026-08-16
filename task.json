@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "description": "Test",
+        "status": "done",
+        "updatedAt": "2026-08-15T21:30:57.392593"
+    },
+    {
+        "id": 3,
+        "description": "Go to the gym and run",
+        "status": "todo",
+        "createdAt": "2026-08-15T21:30:21.232034",
+        "updatedAt": "2026-08-15T21:36:38.604744"
+    },
+    {
+        "id": 4,
+        "description": "Write code",
+        "status": "todo",
+        "createdAt": "2026-08-15T21:30:21.288716",
+        "updatedAt": "2026-08-15T21:30:21.288716"
+    },
+    {
+        "id": 5,
+        "description": "Go to gym",
+        "status": "todo",
+        "createdAt": "2026-08-15T21:30:21.329969",
+        "updatedAt": "2026-08-15T21:30:21.329969"
+    }
+]
